@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Соларен калкулатор – демо</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<script>window.CALC_CONFIG = {
+ "brand": {
+  "name": "Solar.bg",
+  "logo": "https://solar.bg/wp-content/uploads/2023/03/solar-new-logo-1.svg",
+  "primary": "#ffc328",
+  "primaryDark": "#004042",
+  "dark": "#0a1316",
+  "onPrimary": "#0a1316",
+  "textAccent": "#004042",
+  "city": "Габрово",
+  "phone": "+359 876 801 003",
+  "email": "info@solar.bg"
+ },
+ "region": {
+  "name": "Габрово",
+  "yield": 1250
+ },
+ "grid": {
+  "mode": "packages",
+  "panelW": 550,
+  "panelArea": 2.6,
+  "packagesNote": "Цените са от сайта solar.bg (вкл. ДДС, конструкция и монтаж) и зависят от вида на покрива. Проектирането се заплаща отделно. Точната конфигурация се потвърждава при огледа.",
+  "packages": [
+   {
+    "n": "Хибриден трифазен соларен сет 10 kW + батерия 10,24 kWh",
+    "kw": 10.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 14927.17,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 15 kW + батерия 20,48 kWh",
+    "kw": 15.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 17774.72,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 10470.79,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 10117.27,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 11326.15,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 11467.72,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 11114.2,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 12323.08,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 9473.87,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 9120.35,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 10329.23,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 11290.49,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 10936.97,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 12145.85,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 12287.41,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 11933.89,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 13142.77,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 10293.56,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 9940.04,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 11148.92,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 11132.04,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 10736.62,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 12043.27,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 12128.96,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 11733.54,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 13040.2,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 13125.89,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 12730.46,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 14037.12,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 10135.12,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 9739.69,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 11046.35,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 11969.93,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 11574.5,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 12881.16,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 12966.85,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 12571.43,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 13878.08,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 13963.78,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 13568.35,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 14875.01,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 10973.0,
+    "install": true,
+    "roof": "flat",
+    "desc": "Цена за плосък покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 10577.58,
+    "install": true,
+    "roof": "metal",
+    "desc": "Цена за покрив от термопанел, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 11884.24,
+    "install": true,
+    "roof": "ground",
+    "desc": "Цена за наземна конструкция, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 9757.55,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 10754.47,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 11751.4,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 5,12 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 10577.24,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 10,24 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 11574.17,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 5 kW + батерия 15,36 kWh",
+    "kw": 5.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 12571.09,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 10446.73,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 11443.66,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 12440.58,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 13437.5,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 5,12 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 11284.62,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 10,24 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 12281.54,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 15,36 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 13278.47,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 6 kW + батерия 20,48 kWh",
+    "kw": 6.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 14275.39,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 8 kW + батерия 5,12 kWh",
+    "kw": 8.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 12367.1,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 8 kW + батерия 10,24 kWh",
+    "kw": 8.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 13364.03,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 8 kW + батерия 15,36 kWh",
+    "kw": 8.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 14360.95,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 8 kW + батерия 20,48 kWh",
+    "kw": 8.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 15357.88,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 8 kW + батерия 5,12 kWh",
+    "kw": 8.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 12662.48,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 8 kW + батерия 10,24 kWh",
+    "kw": 8.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 13659.41,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 8 kW + батерия 15,36 kWh",
+    "kw": 8.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 14656.33,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 8 kW + батерия 20,48 kWh",
+    "kw": 8.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 15653.26,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 10 kW + батерия 5,12 kWh",
+    "kw": 10.0,
+    "ph": 1,
+    "batt": 5.12,
+    "p": 14219.88,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 10 kW + батерия 10,24 kWh",
+    "kw": 10.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 15216.8,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 10 kW + батерия 15,36 kWh",
+    "kw": 10.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 16213.73,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 10 kW + батерия 20,48 kWh",
+    "kw": 10.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 17210.65,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 10 kW + батерия 5,12 kWh",
+    "kw": 10.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 14367.58,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 10 kW + батерия 10,24 kWh",
+    "kw": 10.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 15364.5,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 10 kW + батерия 15,36 kWh",
+    "kw": 10.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 16361.42,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 10 kW + батерия 20,48 kWh",
+    "kw": 10.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 17358.35,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 12 kW + батерия 10,24 kWh",
+    "kw": 12.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 16891.16,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 12 kW + батерия 15,36 kWh",
+    "kw": 12.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 17888.09,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 12 kW + батерия 20,48 kWh",
+    "kw": 12.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 18885.01,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 12 kW + батерия 5,12 kWh",
+    "kw": 12.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 15698.54,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 12 kW + батерия 10,24 kWh",
+    "kw": 12.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 16695.47,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 12 kW + батерия 15,36 kWh",
+    "kw": 12.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 17692.39,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 12 kW + батерия 20,48 kWh",
+    "kw": 12.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 18689.32,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 15 kW + батерия 5,12 kWh",
+    "kw": 15.0,
+    "ph": 3,
+    "batt": 5.12,
+    "p": 17913.18,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 15 kW + батерия 10,24 kWh",
+    "kw": 15.0,
+    "ph": 3,
+    "batt": 10.24,
+    "p": 18910.1,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 15 kW + батерия 15,36 kWh",
+    "kw": 15.0,
+    "ph": 3,
+    "batt": 15.36,
+    "p": 19907.03,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден трифазен соларен сет 15 kW + батерия 20,48 kWh",
+    "kw": 15.0,
+    "ph": 3,
+    "batt": 20.48,
+    "p": 20903.95,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 16 kW + батерия 10,24 kWh",
+    "kw": 16.0,
+    "ph": 1,
+    "batt": 10.24,
+    "p": 19777.37,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 16 kW + батерия 15,36 kWh",
+    "kw": 16.0,
+    "ph": 1,
+    "batt": 15.36,
+    "p": 20774.29,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   },
+   {
+    "n": "Хибриден монофазен соларен сет 16 kW + батерия 20,48 kWh",
+    "kw": 16.0,
+    "ph": 1,
+    "batt": 20.48,
+    "p": 21771.22,
+    "install": true,
+    "roof": "tile",
+    "desc": "Цена за керемиден покрив, вкл. конструкция, монтаж и OptiSol",
+    "url": "https://solar.bg/c/hibridni-sistemi-za-bita-lv"
+   }
+  ]
+ },
+ "offgrid": null
+};</script>
+<script src="engine.js"></script>
+</body>
+</html>
